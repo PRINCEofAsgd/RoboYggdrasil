@@ -1,0 +1,17 @@
+schema: spec-driven
+context: |
+  使用简体中文，保留 OpenSpec 结构标题和 SHALL/MUST 关键字。
+  先读 openspec/project.md 和 docs/engineering.md。模块入口见 docs/product.md。
+  项目背景、技术栈及交付约束见 openspec/project.md。示例能力和部署示例仅用于展示格式。
+rules:
+  proposal:
+    - 列出用户可见影响、能力路径和不在本次范围内的事项。
+  specs:
+    - 每个 Requirement 都要有可验证的 Scenario。已有能力修改时保留仍然有效的场景。
+    - 主规格的 Purpose 同时提供模块导读、数据关联和实现入口。
+  tasks:
+    - 按实现、验证、受影响文档列出可核对的任务。
+operations:
+  archive:
+    guidance:
+      - 核对主规格 Purpose 中的模块导读和数据关联，按需直接更新。
