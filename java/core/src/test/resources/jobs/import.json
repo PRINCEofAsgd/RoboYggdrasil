@@ -1,0 +1,6 @@
+{
+  "formatVersion": 1,
+  "type": "import",
+  "sourceDirectory": "input/Push T",
+  "outputManifest": "runs/import/manifest.json"
+}

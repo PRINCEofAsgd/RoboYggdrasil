@@ -1,12 +1,13 @@
 # 项目与变更指南
 
-`<项目名称>` 为 `<目标用户>` 提供 `<核心能力>`。由[产品地图](../docs/product.md)进入各模块。当前行为以 `specs/<能力>/spec.md` 描述，计划中的变化单独写在 `changes/`。
+RoboYggdrasil 为机器人研发团队提供演示轨迹的本地处理基础。由[产品地图](../docs/product.md)进入各模块。当前行为以 `specs/<能力>/spec.md` 描述，计划中的变化单独写在 `changes/`。
 
 ## 约束
 
-- 沿用[工程规范](../docs/engineering.md)中的 `<技术栈、分层和数据约束>`。
-- 按[系统架构](../docs/architecture.md)核对 `<交付方式、接口与身份认证约束>`。
-- `Purpose` 写给阅读代码的人，说明原理、关联表、必要接口和源码入口。`Requirements` 只写可观察行为。字段定义链接到[数据字典](../docs/database-structure.md)。
+- 沿用[工程规范](../docs/engineering.md)中的 Java 版本、模块依赖和源数据保护约定。
+- 按[系统架构](../docs/architecture.md)核对作业协议、引用解析、报告比较和只读复核边界。
+- `Purpose` 写给阅读代码的人，说明原理、数据关联、必要接口和源码入口。`Requirements` 只写可观察行为。表字段链接到[数据库结构](../docs/database-structure.md)，数据文件链接到[数据包总览](../docs/data/README.md)中的对应说明。
+- 变更涉及数据包时，在任务中写明受影响的包、说明路径和验证样本。按[数据包文档规范](../docs/engineering.md#数据包文档)同步并核对后再归档。
 
 ## 选择工作量
 

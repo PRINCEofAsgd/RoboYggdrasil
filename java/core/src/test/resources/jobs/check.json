@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "type": "check",
+  "manifest": "runs/import/manifest.json",
+  "fromEpisode": 0,
+  "toEpisode": 2,
+  "ruleVersion": "v1",
+  "parameters": {"Q03": {"toleranceUs": 1000}},
+  "reportDirectory": "runs/check"
+}

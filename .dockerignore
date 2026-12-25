@@ -20,3 +20,12 @@ docs
 openspec
 AGENTS.md
 **/dist
+
+java/*/target
+fixtures/pusht/generated
+**/__pycache__
+**/.venv
+
+runs
+python/build
+**/*.egg-info

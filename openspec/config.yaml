@@ -6,12 +6,15 @@ context: |
 rules:
   proposal:
     - 列出用户可见影响、能力路径和不在本次范围内的事项。
+    - 涉及数据包时说明输入、输出和已有数据兼容性。
   specs:
     - 每个 Requirement 都要有可验证的 Scenario。已有能力修改时保留仍然有效的场景。
     - 主规格的 Purpose 同时提供模块导读、数据关联和实现入口。
   tasks:
     - 按实现、验证、受影响文档列出可核对的任务。
+    - 新增或改变数据包时，按 docs/engineering.md 的数据包文档规范，列出 docs/data/ 总览、对应说明和实际样本核对任务。
 operations:
   archive:
     guidance:
       - 核对主规格 Purpose 中的模块导读和数据关联，按需直接更新。
+      - 涉及数据包时，核对对应说明链接、样本验证结果及未验证项。

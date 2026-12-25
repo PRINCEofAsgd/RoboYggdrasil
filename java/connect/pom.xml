@@ -1,0 +1,26 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.roboyggdrasil</groupId>
+    <artifactId>roboyggdrasil</artifactId>
+    <version>0-SNAPSHOT</version>
+  </parent>
+  <artifactId>connect</artifactId>
+  <dependencies>
+    <dependency>
+      <groupId>org.roboyggdrasil</groupId>
+      <artifactId>core</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.roboyggdrasil</groupId>
+      <artifactId>store-local</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
+      <groupId>org.duckdb</groupId>
+      <artifactId>duckdb_jdbc</artifactId>
+      <version>1.4.4.0</version>
+    </dependency>
+  </dependencies>
+</project>

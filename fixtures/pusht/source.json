@@ -1,0 +1,40 @@
+{
+  "dataset": "lerobot/pusht",
+  "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+  "license": "mit",
+  "licenseSource": "README.md",
+  "sha256": {
+    ".gitattributes": "a2bdf429c1bc3858213bb4b7a748fa36a71536a5a1ff98861281853c3c2be1f2",
+    "README.md": "246e94b68f204bfcd05bb32e23631c3316b8de6152d7a85e693d4455540ef72f",
+    "data/chunk-000/file-000.parquet": "9abc0431f12d10c33b5b37b1bf1e6e557c8ae1c8c29fb86658969e48fcbbbf01",
+    "meta/episodes/chunk-000/file-000.parquet": "bc1226f33d3d1635ec1954f9942073709be8e106fde5f4f16b9d52edc4e0ebc4",
+    "meta/info.json": "0b46becc21ad92b117da1e95daf44110bb21d0bde75638b4ad167c8ccd959d38",
+    "meta/stats.json": "2a58f97df48893274c587fdf09f5cecb31fe385b1e188a82197a8972ccfb9d6d",
+    "meta/tasks.parquet": "95535f5152771bc0a6ab0fd93d23d7c1fecd9b7a13dc117852dfdd94f5b2c711",
+    "videos/observation.image/chunk-000/file-000.mp4": "f58d11857651dad5983c021b56a50a68a6ce19068834c1fb5cac099219fb3a78"
+  },
+  "controls": [
+    {
+      "episode": 0,
+      "rows": [
+        0,
+        161
+      ],
+      "videoUs": [
+        0,
+        16100000
+      ]
+    },
+    {
+      "episode": 1,
+      "rows": [
+        161,
+        279
+      ],
+      "videoUs": [
+        16100000,
+        27900000
+      ]
+    }
+  ]
+}

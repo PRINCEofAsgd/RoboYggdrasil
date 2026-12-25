@@ -19,3 +19,13 @@ db-migration-report/
 # 测试产物
 coverage.out
 *.test
+
+# 本地构建与样本
+/java/*/target/
+/fixtures/pusht/generated/
+**/__pycache__/
+.venv/
+/studio/dist/
+/python/build/
+*.egg-info/
+/runs/
